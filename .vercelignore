@@ -1,0 +1,37 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Large model file - download at runtime instead
+yolov8n.pt
+
+# Runtime directories (generated at runtime)
+uploads/
+screenshots/
+outputs/
+
+# Database (ephemeral in serverless)
+system_memory.db
+dashboard/backend/system_memory.db
+
+# ML model pickle (regenerated)
+normality_model.pkl
+dashboard/backend/normality_model.pkl
+
+# Git
+.git/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
